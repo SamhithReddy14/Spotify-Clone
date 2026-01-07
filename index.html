@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spotify - Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="logo.jpeg" alt="Logo" />
+      <h2>Spotify</h2>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Albums</a></li>
+      <li><a href="#">Artists</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>🎵 Feel the Beat, Live the Music</h1>
+    <p>Click an album to play — cover and title will update in the player.</p>
+  </header>
+
+  <!-- Albums -->
+  <main class="container">
+    <h2>Top Albums</h2>
+    <div class="album-grid" id="albumGrid">
+
+      <!-- 1 -->
+      <div class="album-card"
+           data-song="songs/1.mp3"
+           data-title="Legion — It's Always Blue"
+           data-cover="covers/1.jpg">
+        <img src="covers/1.jpg" alt="Legion">
+        <h3>Legion</h3>
+        <p>It's Always Blue</p>
+      </div>
+
+      <!-- 2 -->
+      <div class="album-card"
+           data-song="songs/2.mp3"
+           data-title="True Love — If You Don't Then Lie"
+           data-cover="covers/2.jpg">
+        <img src="covers/2.jpg" alt="True Love">
+        <h3>True Love</h3>
+        <p>If You Don't Then Lie</p>
+      </div>
+
+      <!-- 3 -->
+      <div class="album-card"
+           data-song="songs/3.mp3"
+           data-title="Trap Cartel — TRAP"
+           data-cover="covers/2.jpg">
+        <img src="covers/2.jpg" alt="Trap Cartel">
+        <h3>Trap Cartel</h3>
+        <p>TRAP</p>
+      </div>
+
+      <!-- 4 -->
+      <div class="album-card"
+           data-song="songs/4.mp3"
+           data-title="They Mad — Lowkey Pesci"
+           data-cover="covers/4.jpg">
+        <img src="covers/4.jpg" alt="They Mad">
+        <h3>They Mad</h3>
+        <p>Lowkey Pesci</p>
+      </div>
+
+      <!-- 5 -->
+      <div class="album-card"
+           data-song="songs/5.mp3"
+           data-title="Plug Walk — Rich The Kid"
+           data-cover="covers/5.jpg">
+        <img src="covers/5.jpg" alt="Plug Walk">
+        <h3>Plug Walk</h3>
+        <p>Rich The Kid</p>
+      </div>
+
+      <!-- 6 (generic) -->
+      <div class="album-card"
+           data-song="songs/6.mp3"
+           data-title="Song Title — Artist Name"
+           data-cover="covers/6.jpg">
+        <img src="covers/6.jpg" alt="Song Title">
+        <h3>Song Title</h3>
+        <p>Artist Name</p>
+      </div>
+
+      <!-- 7 -->
+      <div class="album-card"
+           data-song="songs/7.mp3"
+           data-title="The Safety Dance — Sleeping At Last"
+           data-cover="covers/7.jpg">
+        <img src="covers/7.jpg" alt="The Safety Dance">
+        <h3>The Safety Dance</h3>
+        <p>Sleeping At Last</p>
+      </div>
+
+      <!-- 8 -->
+      <div class="album-card"
+           data-song="songs/8.mp3"
+           data-title="Back-It Up — Official Rec"
+           data-cover="covers/8.jpg">
+        <img src="covers/8.jpg" alt="Back-It Up">
+        <h3>Back-It Up</h3>
+        <p>Official Rec</p>
+      </div>
+
+      <!-- 9 -->
+      <div class="album-card"
+           data-song="songs/9.mp3"
+           data-title="Sunset Portrait — Indie Vibes"
+           data-cover="covers/9.jpg">
+        <img src="covers/9.jpg" alt="Sunset Portrait">
+        <h3>Sunset Portrait</h3>
+        <p>Indie Vibes</p>
+      </div>
+
+      <!-- 10 -->
+      <div class="album-card"
+           data-song="songs/10.mp3"
+           data-title="Orange — Clay"
+           data-cover="covers/10.jpg">
+        <img src="covers/10.jpg" alt="Orange">
+        <h3>Orange</h3>
+        <p>Clay</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Player -->
+  <footer class="player">
+    <div class="player-info">
+      <div class="equalizer" id="equalizer">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <img id="currentCover" src="covers/1.jpg" alt="cover">
+      <div>
+        <h4 id="currentSong">Select a song</h4>
+      </div>
+    </div>
+
+    <div class="controls">
+      <i id="backwardBtn" class="fas fa-backward"></i>
+      <i id="prevBtn" class="fas fa-step-backward"></i>
+      <i id="playPauseBtn" class="fas fa-play-circle"></i>
+      <i id="stopBtn" class="fas fa-stop-circle"></i>
+      <i id="nextBtn" class="fas fa-step-forward"></i>
+      <i id="forwardBtn" class="fas fa-forward"></i>
+      <i id="repeatBtn" class="fas fa-redo-alt"></i>
+    </div>
+
+    <input type="range" id="progressBar" min="0" max="100" value="0">
+    <audio id="audioPlayer"></audio>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
